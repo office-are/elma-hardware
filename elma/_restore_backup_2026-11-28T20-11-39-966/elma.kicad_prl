@@ -2,7 +2,7 @@
   "board": {
     "active_layer": 0,
     "active_layer_preset": "",
-    "auto_track_width": false,
+    "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [],
     "high_contrast_mode": 0,
@@ -16,13 +16,12 @@
       "zones": 0.6
     },
     "prototype_zone_fills": false,
-    "ratsnest_display_mode": 0,
     "selection_filter": {
       "dimensions": true,
       "footprints": true,
       "graphics": true,
       "keepouts": true,
-      "lockedItems": true,
+      "lockedItems": false,
       "otherItems": true,
       "pads": true,
       "text": true,
@@ -32,6 +31,7 @@
     },
     "visible_items": [
       "vias",
+      "footprint_text",
       "footprint_anchors",
       "ratsnest",
       "grid",
@@ -46,9 +46,14 @@
       "pads",
       "zones",
       "drc_warnings",
-      "shapes"
+      "drc_exclusions",
+      "locked_item_shadows",
+      "conflict_shadows",
+      "shapes",
+      "board_outline_area",
+      "ly_points"
     ],
-    "visible_layers": "00000000_00000000_0ffcffff_ffffffff",
+    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
     "zone_display_mode": 0
   },
   "git": {
@@ -58,7 +63,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "USB-QC3.kicad_prl",
+    "filename": "elma.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {
@@ -87,16 +92,16 @@
       9
     ],
     "col_widths": [
-      162,
-      147,
-      89,
-      85,
-      89,
-      89,
-      89,
-      63,
-      89,
-      89
+      233,
+      214,
+      140,
+      106,
+      140,
+      140,
+      140,
+      79,
+      140,
+      140
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
